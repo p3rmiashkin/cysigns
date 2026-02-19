@@ -4,7 +4,7 @@ def check_data(file_path):
     with open(file_path, 'r', encoding='utf-8') as file:
         js_array = file.read()
     array = js_array.replace('const signs = ', '')
-    array = array.replace(';', '')
+    array = array.replace(';', '') #
     array = array.replace("'", '"')
     data = json.loads(array)
 
